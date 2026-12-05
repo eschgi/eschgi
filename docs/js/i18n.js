@@ -67,9 +67,9 @@
 
     // ---- Front page: work
     "At work, and in my free time.": { de: "Bei der Arbeit und in meiner Freizeit.", it: "Al lavoro e nel tempo libero." },
-    "foodProcess is what I build at work. The self-hosted trading software, kept private, and Share, an open-source app for sharing photos, are my own projects, built in my free time.": {
-      de: "foodProcess entwickle ich bei der Arbeit. Die selbst gehostete Trading-Software, die privat bleibt, und Share, eine Open-Source-App zum Teilen von Fotos, sind eigene Projekte, entstanden in meiner Freizeit.",
-      it: "foodProcess è ciò che sviluppo al lavoro. Il software di trading self-hosted, che resta privato, e Share, un'app open source per condividere foto, sono progetti miei, nati nel tempo libero.",
+    "foodProcess is what I build at work. The self-hosted trading software, kept private, Share, an open-source app for sharing photos, and Shoebox, an open-source viewer for the photos and videos on your computer, are my own projects, built in my free time.": {
+      de: "foodProcess entwickle ich bei der Arbeit. Die selbst gehostete Trading-Software, die privat bleibt, Share, eine Open-Source-App zum Teilen von Fotos, und Shoebox, ein Open-Source-Viewer für die Fotos und Videos auf deinem Computer, sind eigene Projekte, entstanden in meiner Freizeit.",
+      it: "foodProcess è ciò che sviluppo al lavoro. Il software di trading self-hosted, che resta privato, Share, un'app open source per condividere foto, e Shoebox, un visualizzatore open source per le foto e i video sul tuo computer, sono progetti miei, nati nel tempo libero.",
     },
     "At work": { de: "Bei der Arbeit", it: "Al lavoro" },
     "In my free time": { de: "In meiner Freizeit", it: "Nel tempo libero" },
@@ -273,6 +273,20 @@
     "Sending on a phone with a PIN: Send your files. Photos, videos, documents, anything. No app, no account.": {
       de: "Senden mit PIN auf einem Smartphone: „Send your files. Photos, videos, documents, anything. No app, no account.“",
       it: "Invio con un PIN da uno smartphone: «Send your files. Photos, videos, documents, anything. No app, no account.»",
+    },
+
+    // Shoebox
+    "A simple viewer for the photos and videos in your own folders: a timeline grouped by day, albums, every folder with all its files, search, and any file a phone on the same network sends from its browser. It reads the files where they are and changes none of them unless you ask.": {
+      de: "Ein schlichter Viewer für die Fotos und Videos in deinen eigenen Ordnern: eine Zeitleiste nach Tagen, Alben, jeder Ordner mit allen seinen Dateien, Suche und jede Datei, die ein Smartphone im selben Netzwerk aus seinem Browser sendet. Er liest die Dateien dort, wo sie liegen, und ändert keine, solange du es nicht verlangst.",
+      it: "Un semplice visualizzatore per le foto e i video nelle tue cartelle: una timeline raggruppata per giorno, album, ogni cartella con tutti i suoi file, ricerca e qualsiasi file che uno smartphone sulla stessa rete invia dal suo browser. Legge i file dove si trovano e non ne modifica nessuno, a meno che tu non lo chieda.",
+    },
+    "Tauri 2 app": { de: "Tauri-2-App", it: "app Tauri 2" },
+    "core and database": { de: "Kern und Datenbank", it: "core e database" },
+    "English, German, Italian": { de: "Englisch, Deutsch, Italienisch", it: "inglese, tedesco, italiano" },
+    // The folder names are what the screenshot shows, in English.
+    "Shoebox's page Folders: the folder tree beside the photos and a PDF of the folder 2026-11 Alps weekend, grouped by day": {
+      de: "Die Seite „Folders“ von Shoebox: der Ordnerbaum neben den Fotos und einem PDF des Ordners 2026-11 Alps weekend, nach Tagen gruppiert",
+      it: "La pagina «Folders» di Shoebox: l'albero delle cartelle accanto alle foto e a un PDF della cartella 2026-11 Alps weekend, raggruppati per giorno",
     },
 
     // ---- Front page: how I work
@@ -534,8 +548,9 @@
       de: "die selbst gehostete Trading-Software, in meiner Freizeit",
       it: "il software di trading self-hosted, nel tempo libero",
     },
+    "the photo and video viewer, in my free time": { de: "der Foto- und Video-Viewer, in meiner Freizeit", it: "il visualizzatore di foto e video, nel tempo libero" },
     "the app I built with AI, for myself": { de: "die App, die ich mit KI für mich gebaut habe", it: "l'app che ho creato con l'IA, per me stesso" },
-    "all three": { de: "alle drei", it: "tutti e tre" },
+    "all four": { de: "alle vier", it: "tutti e quattro" },
     "languages & technologies (e.g. stack data)": { de: "Sprachen & Technologien (z. B. stack data)", it: "linguaggi e tecnologie (es. stack data)" },
     "how I work with AI": { de: "wie ich mit KI arbeite", it: "come lavoro con l'IA" },
     "GitHub numbers": { de: "Zahlen von GitHub", it: "numeri da GitHub" },
