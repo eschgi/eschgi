@@ -989,6 +989,10 @@
       project(doc, "share");
     }
 
+    function shoebox(doc) {
+      project(doc, "shoebox");
+    }
+
     function projects(doc) {
       // A space, not "", so the separating line keeps its height.
       work(doc);
@@ -996,6 +1000,8 @@
       building(doc);
       line(" ");
       share(doc);
+      line(" ");
+      shoebox(doc);
     }
 
     var GROUP_ALIASES = {
@@ -1084,6 +1090,7 @@
     var workCommand = withHome(work);
     var buildingCommand = withHome(building);
     var shareCommand = withHome(share);
+    var shoeboxCommand = withHome(shoebox);
     var projectsCommand = withHome(projects);
     var stackCommand = withHome(stack);
     var aiCommand = withHome(ai);
@@ -1091,7 +1098,7 @@
 
     function ls() {
       line(
-        [key("about.txt"), key("work.md"), key("building.md"), key("share.md"), key("stack/"), key("ai.md"), key("contact.txt"), key("production.ts")].join("  ")
+        [key("about.txt"), key("work.md"), key("building.md"), key("share.md"), key("shoebox.md"), key("stack/"), key("ai.md"), key("contact.txt"), key("production.ts")].join("  ")
       );
     }
 
@@ -1110,6 +1117,8 @@
           return aiCommand([]);
         case "share.md":
           return shareCommand([]);
+        case "shoebox.md":
+          return shoeboxCommand([]);
         case "contact.txt":
           return contactCommand([]);
         case "production.ts":
@@ -1224,7 +1233,8 @@
         entry(key("work"), t("foodProcess, what I build at work"));
         entry(key("building"), t("the self-hosted trading software, in my free time"));
         entry(key("share"), t("the app I built with AI, for myself"));
-        entry(key("projects"), t("all three"));
+        entry(key("shoebox"), t("the photo and video viewer, in my free time"));
+        entry(key("projects"), t("all four"));
         entry(key("stack"), t("languages & technologies (e.g. stack data)"));
         entry(key("ai"), t("how I work with AI"));
         entry(key("stats"), t("GitHub numbers"));
@@ -1247,6 +1257,7 @@
       skills: stackCommand,
       ai: aiCommand,
       share: shareCommand,
+      shoebox: shoeboxCommand,
       stats: stats,
       contact: contactCommand,
       socials: contactCommand,
