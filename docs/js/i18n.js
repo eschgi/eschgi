@@ -283,10 +283,10 @@
     "Tauri 2 app": { de: "Tauri-2-App", it: "app Tauri 2" },
     "core and database": { de: "Kern und Datenbank", it: "core e database" },
     "English, German, Italian": { de: "Englisch, Deutsch, Italienisch", it: "inglese, tedesco, italiano" },
-    // The folder names are what the screenshot shows, in English.
-    "Shoebox's page Folders: the folder tree beside the photos and a PDF of the folder 2026-11 Alps weekend, grouped by day": {
-      de: "Die Seite „Folders“ von Shoebox: der Ordnerbaum neben den Fotos und einem PDF des Ordners 2026-11 Alps weekend, nach Tagen gruppiert",
-      it: "La pagina «Folders» di Shoebox: l'albero delle cartelle accanto alle foto e a un PDF della cartella 2026-11 Alps weekend, raggruppati per giorno",
+    // The day and the page names are what the screenshot shows, in English.
+    "Shoebox's timeline: the photos and videos of Saturday 28 November, grouped by day, beside the pages Albums, Folders and From phone": {
+      de: "Die Zeitleiste von Shoebox: die Fotos und Videos von Saturday 28 November, nach Tagen gruppiert, neben den Seiten Albums, Folders und From phone",
+      it: "La timeline di Shoebox: le foto e i video di Saturday 28 November, raggruppati per giorno, accanto alle pagine Albums, Folders e From phone",
     },
 
     // ---- Front page: how I work
